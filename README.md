@@ -14,18 +14,16 @@ It keeps project memory, a decision history, and controlled iteration so approve
 
 ## Installation
 
-> Replace `YOUR-USERNAME` with the GitHub account that hosts this repo.
-
 ### Any skill-compatible agent (quickest)
 
 ```bash
-npx skills add YOUR-USERNAME/brandforge-skill
+npx skills add taher-qwaider/brandforge-skill
 ```
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/brandforge-skill.git
+git clone https://github.com/taher-qwaider/brandforge-skill.git
 # For all your projects:
 cp -r brandforge-skill/brandforge ~/.claude/skills/
 # Or for one project only:
