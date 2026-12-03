@@ -1,0 +1,63 @@
+{
+  "project": {
+    "id": "project-example",
+    "name": null,
+    "version": "1.0",
+    "status": "DISCOVERY",
+    "current_phase": 1,
+    "created_at": null,
+    "updated_at": null
+  },
+  "phase_status": {
+    "DISCOVERY": "in_progress",
+    "NOUN_EXPLORATION": "not_started",
+    "IDEATION": "not_started",
+    "CONCEPT_DEVELOPMENT": "not_started",
+    "IDENTITY_DEVELOPMENT": "not_started",
+    "REFINEMENT": "not_started",
+    "DELIVERY": "not_started"
+  },
+  "brand_brief": {
+    "brand_name": null,
+    "pronunciation": null,
+    "industry": null,
+    "business_description": null,
+    "products_services": [],
+    "purpose": null,
+    "mission": null,
+    "target_audiences": [],
+    "differentiators": [],
+    "positioning": null,
+    "personality_traits": [],
+    "desired_emotional_response": [],
+    "visual_references": [],
+    "preferred_colors": [],
+    "disliked_colors": [],
+    "symbols_to_explore": [],
+    "symbols_to_avoid": [],
+    "competitors": [],
+    "client_supplied_facts": [],
+    "designer_interpretations": [],
+    "approval_status": "pending"
+  },
+  "brand_nouns": {
+    "approved": [],
+    "rejected": []
+  },
+  "concept_families": [],
+  "concepts": [],
+  "selected_concepts": [],
+  "design_preferences": {
+    "colors": [],
+    "typography": [],
+    "shapes": [],
+    "composition": [],
+    "avoid": []
+  },
+  "identity_direction": null,
+  "iterations": [],
+  "decisions": [],
+  "approvals": [],
+  "deliverables": [],
+  "next_action": "Begin brand discovery"
+}

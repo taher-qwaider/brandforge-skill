@@ -1,0 +1,12 @@
+{
+  "name": "BrandForge",
+  "version": "2.1.0",
+  "description": "Platform-independent AI logo and brand identity design skill with interactive UI guidance, project memory, decision history, and controlled iteration.",
+  "entrypoint": "SKILL.md",
+  "directories": [
+    "core",
+    "workflows",
+    "templates",
+    "examples"
+  ]
+}
